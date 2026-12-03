@@ -1,0 +1,30 @@
+.home-intro p { font-size: 16px; margin: 16px 0; }
+.home-intro .home-links {
+  font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 14px;
+}
+h2.home-section {
+  font-size: 20px;
+  margin: 36px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #e6e6e6;
+}
+.research-themes h4 { font-size: 15px; margin: 14px 0 4px; }
+.research-themes p { margin: 0 0 10px; }
+.news-list, .openings-list { list-style: none; padding: 0; margin: 0; }
+.news-list li, .openings-list li { margin: 0 0 8px; padding-left: 86px; text-indent: -86px; }
+.news-date {
+  display: inline-block;
+  width: 80px;
+  margin-right: 6px;
+  text-indent: 0;
+  font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  color: #777;
+  vertical-align: top;
+}
+.news-text { display: inline-block; text-indent: 0; width: calc(100% - 86px); }
+.selected-publications ol { padding-left: 0; text-indent: 0; }
+.selected-publications li { margin-bottom: 10px; }
+.selected-publications .pub-links { font-size: 12px; }
+.home-funding { font-size: 13px; color: #777; margin-top: 36px; }

@@ -1,0 +1,14 @@
+# Front page news. Newest entries are shown first (sorted by date); only the
+# six most recent are displayed. Dates are YYYY-MM-DD; text may use Markdown.
+- date: 2026-11-03
+  text: "New paper in *J. Phys. Chem. C* with Louis Ohl and colleagues on predicting which MAX phases can be converted to MXenes using constrained clustering."
+- date: 2026-09-24
+  text: "Two papers accepted at NeurIPS 2026: *ESS-Flow* (training-free guidance of flow-based models) and *Njord* (probabilistic graph neural networks for ensemble ocean forecasting)."
+- date: 2026-05-01
+  text: "Two papers accepted at ICML 2026: *DAISI* (data assimilation with stochastic interpolants) and particle-guided diffusion models for PDEs."
+- date: 2026-01-22
+  text: "*QUEST*, a robust attention formulation developed with Qualcomm, accepted at ICLR 2026."
+- date: 2025-11-01
+  text: "Filip Ekström Kelvinius defended his PhD thesis on deep learning for materials discovery. Congratulations Dr. Kelvinius!"
+- date: 2025-05-16
+  text: "Amirhossein Ahmadian defended his PhD thesis on out-of-distribution detection and shortcut mitigation. Congratulations Dr. Ahmadian!"

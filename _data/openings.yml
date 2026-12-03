@@ -1,0 +1,8 @@
+# Open positions shown on the front page. Leave the list empty ([]) when there
+# are none; the page then shows a generic pointer to WASP and LiU vacancies.
+# Entry format:
+# - title: Postdoc in probabilistic machine learning
+#   url: https://liu.se/en/work-at-liu/vacancies/12345
+#   deadline: 2027-01-31
+#   text: One-sentence description (optional).
+[]

@@ -72,6 +72,7 @@ social-network-links:
   email: "fredrik.lindsten@liu.se"
 #  facebook:
   github: freli005
+  google-scholar: GylfPngAAAAJ
 #  twitter:
 #  reddit: yourname
   linkedin: fredrik-lindsten-6247923
@@ -177,6 +178,7 @@ scholar:
   style: assests/ieee_bold_title.csl
   bibliography: lindsten.bib
   bibliography_template: bib
+  bibtex_skip_fields: [abstract, month_numeric, selected, pid, comment, owner, timestamp]
 
 
 # Beautiful Jekyll / Dean Attali

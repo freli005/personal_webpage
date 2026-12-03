@@ -3,9 +3,67 @@ layout: page
 title: Fredrik Lindsten
 subtitle: Professor in Machine Learning
 use-site-title: true
+css: "/css/home.css"
 ---
 
+<div class="home-intro">
+<p>
+I am Professor of Machine Learning at <a href="https://liu.se/en">Linköping University</a>,
+where I head the <a href="https://liu.se/en/organisation/liu/ida/stima">Division of Statistics and Machine Learning</a>.
+Together with my <a href="{{ '/team/' | relative_url }}">team</a>, I develop probabilistic machine learning methods: approximate Bayesian inference, generative models,
+and models for graph-structured and spatio-temporal data. A recurring theme is uncertainty, both how to quantify 
+it and how to build models that can reliably represent what they don't know. Much of this work is driven by problems in
+weather forecasting, environmental monitoring, and materials discovery, where the applications shape the methods as much as the methods serve the applications.
+</p>
+</div>
 
-I'm a professor in machine learning and the head of the <a href="https://liu.se/en/organisation/liu/ida/stima">Division of Statistics and Machine Learning</a> at <a href="https://liu.se/en">Linköping University</a>, Sweden. My research interests span a wide range of topics in statistical machine learning, including approximate Bayesian inference, representation learning, graph-based machine learning, and spatio-temporal models. Most of my research is related to (generic) method development, and probabilistic modeling and uncertainty quantification are two common denominators. Together with my <a href="/team/">team</a>, I also work on a range of different applications of machine learning, such as weather forecasting, materials science, biochemistry, and applications in the automotive industry. See <a href="/aboutme/">this page</a> for contact details and a more formal bio.
-<br><br>
-My research is funded by: <a href="https://elliit.se/">ELLIIT</a>, <a href="https://wasp-sweden.org/">WASP</a>, and <a href="https://www.vr.se/english.html">VR</a>
+<h2 class="home-section">Research</h2>
+<div class="row research-themes">
+  <div class="col-sm-6">
+    <h4>Approximate Bayesian inference</h4>
+    <p>Sequential Monte Carlo, Markov chain Monte Carlo and variational methods for learning and inference in latent variable models and dynamical systems.</p>
+  </div>
+  <div class="col-sm-6">
+    <h4>Generative models</h4>
+    <p>Diffusion, flow-based models, and few-step generation. How to use them as priors for inverse problems, data assimilation and scientific simulation.</p>
+  </div>
+  <div class="col-sm-6">
+    <h4>Spatio-temporal and graph-based learning</h4>
+    <p>Graph neural networks and probabilistic models for data on irregular domains. Driving applications include ensemble weather and ocean forecasting, and surrogate models for urban wind flow at street scale.</p>
+  </div>
+  <div class="col-sm-6">
+    <h4>Uncertainty quantification</h4>
+    <p>Calibration and evaluation of probabilistic predictions, and models that know when their input differs from what they were trained on.</p>
+  </div>
+</div>
+
+{% comment %} News section, disabled for now. Items live in _data/news.yml.
+<h2 class="home-section">News</h2>
+{% assign news = site.data.news | sort: "date" | reverse %}
+<ul class="news-list">
+{% for item in news limit: 6 %}
+  <li><span class="news-date">{{ item.date | date: "%b %Y" }}</span><span class="news-text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
+{% endfor %}
+</ul>
+{% endcomment %}
+
+<h2 class="home-section">Open positions</h2>
+{% if site.data.openings and site.data.openings.size > 0 %}
+<ul class="openings-list">
+{% for job in site.data.openings %}
+  <li><a href="{{ job.url }}">{{ job.title }}</a>{% if job.deadline %} <span class="news-date">Deadline {{ job.deadline | date: "%-d %B %Y" }}</span>{% endif %}{% if job.text %}<br>{{ job.text }}{% endif %}</li>
+{% endfor %}
+</ul>
+{% else %}
+<p>There are no open positions at the moment. Prospective PhD students should keep an eye on the <a href="https://wasp-sweden.org/graduate-school/">WASP graduate school</a> and <a href="https://liu.se/en/work-at-liu/vacancies">LiU vacancies</a>, where most positions in my group are announced.</p>
+{% endif %}
+
+{% comment %} Selected publications, disabled for now. Entries are marked selected = {true} in the bib.
+<h2 class="home-section">Selected publications</h2>
+<div class="publication-list selected-publications">
+{% bibliography --query @*[selected=true] -T bib_short %}
+</div>
+<p><a href="{{ '/publications/' | relative_url }}">Full publication list &rarr;</a></p>
+{% endcomment %}
+
+<p class="home-funding">My research is funded by <a href="https://elliit.se/">ELLIIT</a>, <a href="https://wasp-sweden.org/">WASP</a> and <a href="https://www.vr.se/english.html">VR</a>.</p>
