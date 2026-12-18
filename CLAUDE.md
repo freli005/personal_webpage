@@ -17,6 +17,7 @@ Static academic site, deployed to Netlify from `master`. Build and serve locally
   Entries with a `deadline` are hidden automatically once that day has passed; this is
   evaluated at build time, so `.github/workflows/rebuild.yml` triggers a weekly Netlify
   rebuild via the `NETLIFY_BUILD_HOOK` repository secret.
-- The News and Selected publications sections of `index.html` are currently wrapped in
-  `{% comment %}` blocks (disabled, not deleted). Remove the wrappers to re-enable them.
+- The Selected publications section of `index.html` is currently wrapped in a
+  `{% comment %}` block (disabled, not deleted). Remove the wrapper to re-enable it.
+  News is enabled.
 - Changes to `_config.yml` require restarting `jekyll serve`.

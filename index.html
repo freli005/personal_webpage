@@ -37,7 +37,7 @@ weather forecasting, environmental monitoring, and materials discovery, where th
   </div>
 </div>
 
-{% comment %} News section, disabled for now. Items live in _data/news.yml.
+{% comment %} News items live in _data/news.yml. {% endcomment %}
 <h2 class="home-section">News</h2>
 {% assign news = site.data.news | sort: "date" | reverse %}
 <ul class="news-list">
@@ -45,7 +45,6 @@ weather forecasting, environmental monitoring, and materials discovery, where th
   <li><span class="news-date">{{ item.date | date: "%b %Y" }}</span><span class="news-text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
 {% endfor %}
 </ul>
-{% endcomment %}
 
 <h2 class="home-section">Open positions</h2>
 {% comment %} Openings with a deadline are dropped automatically once the deadline day has passed (evaluated at build time). {% endcomment %}

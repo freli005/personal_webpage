@@ -1,13 +1,17 @@
 # Front page news. Newest entries are shown first (sorted by date); only the
 # six most recent are displayed. Dates are YYYY-MM-DD; text may use Markdown.
+# Link papers (arXiv or DOI) and name the co-authors; use "NN and colleagues"
+# when the author list is long.
+- date: 2026-12-18
+  text: "Three papers accepted at ICLR 2027: [*IPG*](https://arxiv.org/abs/2609.37227) with Adhithyan Kalaivanan, Zheng Zhao and Jens Sjölund (interacting particle guidance for inference-time steering of generative models), [*DAWIS*](https://arxiv.org/abs/2610.03314) with Erik Wikingsson, Martin Andrae and Tomas Landelius (data assimilation over a window of states with multitask interpolants), and [*CRPS-LAM*](https://arxiv.org/abs/2510.09484) with Erik Wikingsson, Joel Oskarsson and Tomas Landelius (fast probabilistic regional weather forecasting)."
 - date: 2026-11-03
-  text: "New paper in *J. Phys. Chem. C* with Louis Ohl and colleagues on predicting which MAX phases can be converted to MXenes using constrained clustering."
+  text: "[New paper](https://doi.org/10.1021/acs.jpcc.6c02801) in *J. Phys. Chem. C* with Louis Ohl and colleagues on predicting which MAX phases can be converted to MXenes using constrained clustering."
 - date: 2026-09-24
-  text: "Two papers accepted at NeurIPS 2026: *ESS-Flow* (training-free guidance of flow-based models) and *Njord* (probabilistic graph neural networks for ensemble ocean forecasting)."
+  text: "Two papers accepted at NeurIPS 2026: [*ESS-Flow*](https://arxiv.org/abs/2510.05849) with Adhithyan Kalaivanan, Zheng Zhao and Jens Sjölund (training-free guidance of flow-based models) and [*Njord*](https://arxiv.org/abs/2605.15470) with Daniel Holmberg, Joel Oskarsson, Erik Wikingsson and Teemu Roos (probabilistic graph neural networks for ensemble ocean forecasting)."
 - date: 2026-05-01
-  text: "Two papers accepted at ICML 2026: *DAISI* (data assimilation with stochastic interpolants) and particle-guided diffusion models for PDEs."
+  text: "Two papers accepted at ICML 2026: [*DAISI*](https://arxiv.org/abs/2512.00252) with Martin Andrae, Erik Wikingsson, So Takao and Tomas Landelius (data assimilation with stochastic interpolants) and [particle-guided diffusion models for PDEs](https://arxiv.org/abs/2601.23262) with Andrew Millard and Zheng Zhao."
 - date: 2026-01-22
-  text: "*QUEST*, a robust attention formulation developed with Qualcomm, accepted at ICLR 2026."
+  text: "[*QUEST*](https://openreview.net/forum?id=HkztQWZfl2), a robust attention formulation developed with Hariprasath Govindarajan, Per Sidén and Jacob Roll at Qualcomm, accepted at ICLR 2026."
 - date: 2025-11-01
   text: "Filip Ekström Kelvinius defended his PhD thesis on deep learning for materials discovery. Congratulations Dr. Kelvinius!"
 - date: 2025-05-16

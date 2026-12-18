@@ -151,29 +151,64 @@
 @STRING{uai = {Conference on Uncertainty in Artificial Intelligence ({UAI})}}
 
 
+@InProceedings{WikingssonALL:2027,
+  author    = {Wikingsson, Erik and Andrae, Martin and Landelius, Tomas and Lindsten, Fredrik},
+  title     = {{DAWIS}: Data Assimilation with Windowed Inverse Sampling via Multitask Interpolants},
+  booktitle = PROC #{ 15th } # conf_iclr,
+  year      = {2027},
+  month     = apr,
+  abstract  = {Flow- and diffusion-based generative models have recently emerged as flexible and highly efficient forecasting models for dynamical systems. When combined with inference-time guidance, they offer a promising route to high-dimensional non-Gaussian data assimilation (DA), the problem of combining forecasts with observations to estimate latent system states. Existing filters, however, condition on a fixed history and assimilate only the most recent observation, leaving them unable to revise past states when new observations arrive. Estimates then stay tethered to a history that later observations may contradict, and errors accumulate over the assimilation run. To this end, we introduce DAWIS, a unified DA method covering filtering, fixed-lag smoothing, and block smoothing within a single framework. DAWIS replaces the single flow time of a state-level prior with a multitask stochastic interpolant over a window of consecutive states, assigning a separate flow time to each. An assimilation cycle inverts the window to a vector of per-state turning points and regenerates it under observation guidance, with the turning points controlling how strongly each state is held fixed, revised, or generated from scratch. The same construction can also absorb the forecast into the assimilation cycle, removing the need for a separate forecasting model. Experiments on challenging nonlinear systems show that DAWIS improves on both filtering and smoothing baselines under sparse, noisy, and nonlinear observations.},
+  url       = {https://openreview.net/forum?id=mH80MOIRnu},
+  arxiv     = {https://arxiv.org/abs/2610.03314},
+  note      = {Forthcoming},
+  pid       = {C79},
+}
+
+@InProceedings{KalaivananZSL:2027,
+  author    = {Kalaivanan, Adhithyan and Zhao, Zheng and Sj{\"o}lund, Jens and Lindsten, Fredrik},
+  title     = {Interacting Particle Guidance for Sampling Reward-tilted Generative Priors},
+  booktitle = PROC #{ 15th } # conf_iclr,
+  year      = {2027},
+  month     = apr,
+  abstract  = {Inference-time steering adapts pretrained diffusion and flow-based models to new tasks, e.g., to generate samples from a conditional distribution or samples with desired properties, without retraining. This can be formalized as sampling from a reward-tilted generative prior. As exact sampling from this distribution is intractable, guidance-based methods rely on approximations producing biased samples, and sequential Monte Carlo (SMC) methods correct for this bias using importance weights. However, while exact in the large particle limit, SMC suffers from weight degeneracy and particle collapse in practice. We propose interacting particle guidance (IPG), which replaces reweighting with transport. The particles interact through an additional drift, derived from the Feynman--Kac PDE to cancel the reweighting term, and remain unweighted. Choosing the drift in a reproducing kernel Hilbert space yields a closed-form solution that is cheap to compute, with negligible overhead compared to SMC. We demonstrate the method on Gaussian mixtures with known posteriors, and on high-dimensional image inpainting and protein structure inference tasks.},
+  url       = {https://openreview.net/forum?id=uVnBtqEgSk},
+  arxiv     = {https://arxiv.org/abs/2609.37227},
+  note      = {Forthcoming},
+  pid       = {C78},
+}
+
+@InProceedings{WikingssonOLL:2027,
+  author    = {Wikingsson, Erik and Oskarsson, Joel and Landelius, Tomas and Lindsten, Fredrik},
+  title     = {{CRPS-LAM}: Probabilistic Regional Weather Forecasting with Continuous Ranked Probability Score},
+  booktitle = PROC #{ 15th } # conf_iclr,
+  year      = {2027},
+  month     = apr,
+  abstract  = {Limited-Area Models (LAMs) enable weather forecasting over regional domains at higher resolutions than what is computationally feasible for global models. At such high resolutions, machine learning approaches for weather prediction increasingly rely on ensemble methods to produce probabilistic forecasts. However, existing machine learning LAMs are not scalable due to relying on computationally costly diffusion models or inefficient graph neural networks. We tackle this by introducing a new hybrid CNN/GNN architecture, tailored to the LAM weather forecasting problem. Using this architecture, we construct the DET-LAM deterministic model, producing LAM forecasts both more efficiently and accurately than its graph-based competitor. We then tackle the ensemble forecasting problem, by using this architecture as a backbone for the generative model CRPS-LAM. CRPS-LAM is trained using a Continuous Ranked Probability Score (CRPS) objective, enabling efficient training and sampling in a single forward pass. This yields a speedup of approximately 39x compared to diffusion-based baselines. We evaluate our approach on regional domains in northern Europe, demonstrating that CRPS-LAM produces skillful and well-calibrated forecasts across a range of atmospheric variables.},
+  url       = {https://openreview.net/forum?id=OihfOj2bYc},
+  arxiv     = {https://arxiv.org/abs/2510.09484},
+  note      = {Forthcoming},
+  pid       = {C77},
+}
+
 @InCollection{KalaivananZSL:2026,
   author    = {Kalaivanan, Adhithyan and Zhao, Zheng and Sj{\"o}lund, Jens and Lindsten, Fredrik},
   title     = {{ESS-Flow}: Training-free Guidance of Flow-based Models as Inference in Source Space},
-  booktitle = {Advances in Neural Information Processing Systems 39 (NeurIPS 2026) [Forthcoming]},
+  booktitle = {Advances in Neural Information Processing Systems 39 (NeurIPS 2026)},
   year      = {2026},
   month     = dec,
-  address   = {},
   abstract  = {Guiding pretrained flow-based generative models for conditional generation or to produce samples with desired target properties enables solving diverse tasks without retraining on paired data. We present ESS-Flow, a gradient-free method that leverages the typically Gaussian prior of the source distribution in flow-based models to perform Bayesian inference directly in the source space using Elliptical Slice Sampling. ESS-Flow only requires forward passes through the generative model and observation process, no gradient or Jacobian computations, and is applicable even when gradients are unreliable or unavailable, such as with simulation-based observations or quantization in the generation or observation process. We demonstrate its effectiveness on designing materials with desired target properties and predicting protein structures from sparse inter-residue distance measurements.},
   url     = {https://arxiv.org/abs/2510.05849},
-  note      = {Forthcoming},
   pid       = {C76},
 }
 
 @InCollection{HolmbergOWLR:2026,
   author    = {Holmberg, Daniel and Oskarsson, Joel and Wikingsson, Erik and Lindsten, Fredrik and Roos, Teemu},
   title     = {Njord: A Probabilistic Graph Neural Network for Ensemble Ocean Forecasting},
-  booktitle = {Advances in Neural Information Processing Systems 39 (NeurIPS 2026) [Forthcoming]},
+  booktitle = {Advances in Neural Information Processing Systems 39 (NeurIPS 2026)},
   year      = {2026},
   month     = dec,
-  address   = {},
   abstract  = {Ocean dynamics are inherently chaotic, yet existing machine learning ocean models produce only deterministic forecasts. We introduce Njord, a probabilistic data-driven model for ocean forecasting, applicable to both global and regional domains. Njord combines a deep latent variable framework with a graph neural network architecture, enabling sampling each forecast step in a single forward pass. We apply Njord globally at 0.25° resolution and regionally to the Baltic Sea at 2 km resolution. To scale to these large ocean grids we introduce K-means cluster meshes that adapt to irregular sea surface geometry. Experiments demonstrate strong performance on both domains compared to deterministic machine learning baselines, while also providing uncertainty estimates from the sampled ensemble forecasts. On the global OceanBench benchmark, Njord achieves the lowest errors on average across upper-ocean variables when evaluated against real-world observations, with the largest improvements in surface temperature prediction.},
   url       = {https://arxiv.org/abs/2605.15470},
-  note      = {Forthcoming},
   pid       = {C75},
 }
 
@@ -181,12 +216,12 @@
   title     = {{SDECast}: Probabilistic Weather Forecasting in Continuous Time with Neural {SDEs}},
   author    = {Marchenko, Maria and Andrae, Martin and Lindsten, Fredrik and Naesseth, Christian A.},
   abstract  = {Existing machine learning weather forecasting models typically generate forecasts through autoregressive rollouts at a fixed temporal resolution. While highly efficient for long-range prediction, this formulation can suffer from severe error accumulation when used with shorter time steps and does not explicitly encode the locality and temporal continuity of atmospheric dynamics. To address these limitations, we introduce **SDECast**, a Neural Stochastic Differential Equation (SDE) framework for continuous-time probabilistic weather forecasting. SDECast extends SDE Matching to learn stochastic dynamics directly in physical space, without requiring repeated SDE simulation during training. On a simulated geophysical flow, we show that SDECast recovers meaningful drift dynamics and faithfully reproduces the underlying continuous-time behavior. We then demonstrate its scalability to global weather forecasting at hourly resolution, where SDECast produces skillful probabilistic forecasts for lead times of up to five days.},
-  booktitle = {NeurIPS 2026 Workshops on AI for Stochastic Dynamics (STODY) and Sim2Science [Forthcoming]},
+  booktitle = {NeurIPS 2026 Workshops on AI for Stochastic Dynamics (STODY) and Sim2Science},
   year      = {2026},
   month     = dec,
   url     = {https://arxiv.org/abs/2610.03313},
   note   = {Presented at two NeurIPS 2026 workshops at different conference sites},
-  note      = {Forthcoming},
+  comment   = {Best Paper Runner-up, STODY workshop},
   pid       = {C74}
 }
 

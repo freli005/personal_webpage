@@ -23,6 +23,10 @@
      <span class="fa fa-external-link"></span></a>&nbsp;&mdash;
   {% endif %}
 
+  {% if entry.arxiv %}
+  <a href="{{entry.arxiv}}">arXiv <span class="fa fa-external-link"></span></a>&nbsp;&mdash;
+  {% endif %}
+
   {% if entry.abstract %}
   <a data-toggle="collapse" href="#{{entry.pid}}-abstract">Abstract</a>&nbsp;&mdash;
   {% endif %}
