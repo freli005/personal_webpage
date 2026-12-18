@@ -48,15 +48,27 @@ weather forecasting, environmental monitoring, and materials discovery, where th
 {% endcomment %}
 
 <h2 class="home-section">Open positions</h2>
-{% if site.data.openings and site.data.openings.size > 0 %}
-<ul class="openings-list">
+{% comment %} Openings with a deadline are dropped automatically once the deadline day has passed (evaluated at build time). {% endcomment %}
+{% assign now_s = site.time | date: "%s" | plus: 0 %}
+{% assign open_jobs = "" | split: "" %}
 {% for job in site.data.openings %}
-  <li><a href="{{ job.url }}">{{ job.title }}</a>{% if job.deadline %} <span class="news-date">Deadline {{ job.deadline | date: "%-d %B %Y" }}</span>{% endif %}{% if job.text %}<br>{{ job.text }}{% endif %}</li>
+  {% if job.deadline %}
+    {% assign end_s = job.deadline | date: "%s" | plus: 86400 %}
+    {% if end_s > now_s %}{% assign open_jobs = open_jobs | push: job %}{% endif %}
+  {% else %}
+    {% assign open_jobs = open_jobs | push: job %}
+  {% endif %}
+{% endfor %}
+{% if open_jobs.size > 0 %}
+<ul class="openings-list">
+{% for job in open_jobs %}
+  <li><a href="{{ job.url }}">{{ job.title }}</a>{% if job.deadline %} <span class="opening-deadline">Apply by {{ job.deadline | date: "%-d %B %Y" }}</span>{% endif %}{% if job.text %}<br>{{ job.text }}{% endif %}</li>
 {% endfor %}
 </ul>
 {% else %}
-<p>There are no open positions at the moment. See the <a href="{{ '/students/' | relative_url }}">prospective students</a> page for how PhD positions, internships and MSc thesis projects work, and how to get in touch.</p>
+<p>There are no open positions at the moment.</p>
 {% endif %}
+<p>See the <a href="{{ '/students/' | relative_url }}">prospective students</a> page for how PhD positions, postdocs, internships and MSc thesis projects work, and how to get in touch.</p>
 
 {% comment %} Selected publications, disabled for now. Entries are marked selected = {true} in the bib.
 <h2 class="home-section">Selected publications</h2>

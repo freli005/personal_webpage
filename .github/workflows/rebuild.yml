@@ -1,0 +1,25 @@
+# Trigger a Netlify rebuild on a schedule so that time-dependent content
+# (open positions past their deadline) is re-evaluated without a push.
+# Requires a Netlify build hook URL stored as the repository secret
+# NETLIFY_BUILD_HOOK (Netlify: Site configuration -> Build & deploy ->
+# Build hooks). Does nothing if the secret is not set.
+name: Scheduled rebuild
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"   # every Monday 03:17 UTC
+  workflow_dispatch:
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Netlify build hook
+        env:
+          HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "NETLIFY_BUILD_HOOK secret not set; skipping."
+            exit 0
+          fi
+          curl -sf -X POST -d '{}' "$HOOK"

@@ -14,6 +14,9 @@ Static academic site, deployed to Netlify from `master`. Build and serve locally
 - Front page news lives in `_data/news.yml` (date + Markdown text). The six most
   recent items are shown. Add an item for accepted papers, PhD defenses, awards and
   new positions. Open positions go in `_data/openings.yml` (empty list when none).
+  Entries with a `deadline` are hidden automatically once that day has passed; this is
+  evaluated at build time, so `.github/workflows/rebuild.yml` triggers a weekly Netlify
+  rebuild via the `NETLIFY_BUILD_HOOK` repository secret.
 - The News and Selected publications sections of `index.html` are currently wrapped in
   `{% comment %}` blocks (disabled, not deleted). Remove the wrappers to re-enable them.
 - Changes to `_config.yml` require restarting `jekyll serve`.

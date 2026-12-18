@@ -1,8 +1,11 @@
 # Open positions shown on the front page. Leave the list empty ([]) when there
-# are none; the page then shows a generic pointer to WASP and LiU vacancies.
+# are none; the page then shows a pointer to the prospective students page.
 # Entry format:
 # - title: Postdoc in probabilistic machine learning
 #   url: https://liu.se/en/work-at-liu/vacancies/12345
 #   deadline: 2027-01-31
 #   text: One-sentence description (optional).
-[]
+- title: Postdoc in generative AI for science and engineering
+  url: https://liu.se/en/work-at-liu/vacancies/30212
+  deadline: 2027-01-15
+  text: A fully funded two-year position on generative models for scientific and engineering applications, with freedom to shape the research direction. Intended start spring/summer 2027.

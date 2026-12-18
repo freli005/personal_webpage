@@ -11,8 +11,17 @@ h2.home-section {
 }
 .research-themes h4 { font-size: 15px; margin: 14px 0 4px; }
 .research-themes p { margin: 0 0 10px; }
-.news-list, .openings-list { list-style: none; padding: 0; margin: 0; }
-.news-list li, .openings-list li { margin: 0 0 8px; padding-left: 86px; text-indent: -86px; }
+.news-list { list-style: none; padding: 0; margin: 0; }
+.news-list li { margin: 0 0 8px; padding-left: 86px; text-indent: -86px; }
+.openings-list { list-style: disc outside; padding-left: 1.2em; margin: 0 0 10px; }
+.openings-list li { margin: 0 0 10px; }
+.opening-deadline {
+  margin-left: 8px;
+  font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  color: #777;
+  white-space: nowrap;
+}
 .news-date {
   display: inline-block;
   width: 80px;
