@@ -4,6 +4,8 @@ title: My research team
 subtitle: The people who do most of the work
 ---
 
+Interested in joining the group? See the [prospective students]({{ '/students/' | relative_url }}) page for how PhD positions, internships and MSc theses work.
+
 ### Current team
 I'm currently supervising seven PhD students as main supervisor.
 

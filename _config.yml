@@ -21,6 +21,7 @@ baseurl: ""
 # List of links in the navigation bar
 navbar-links:
   Team: "team"
+  Prospective students: "students"
   Research:
     - Publications: "publications"
    # - Talks: "talks"
@@ -169,6 +170,7 @@ exclude:
   - README.md
   - netlify.toml
   - vendor
+  - form.pdf
 
 plugins:
   - jekyll-sitemap

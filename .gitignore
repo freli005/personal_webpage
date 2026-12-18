@@ -12,3 +12,6 @@ vendor/
 .bundle/
 .jekyll-cache/
 .jekyll-metadata
+
+# local reference copies, not part of the site
+form.pdf
